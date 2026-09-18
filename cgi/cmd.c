@@ -1033,7 +1033,7 @@ void request_command_data(int cmd) {
 
 		case CMD_ADD_SVC_COMMENT:
 		case CMD_ACKNOWLEDGE_SVC_PROBLEM:
-			printf("<tr><td CLASS='optBoxRequiredItem'>Host Name:</td><td><b>");
+			printf("<tr><td CLASS='optBoxRequiredItem'>Hostname:</td><td><b>");
 			printf("<INPUT TYPE='TEXT' NAME='host' VALUE='%s'>", escape_string(host_name));
 			printf("</b></td></tr>\n");
 			printf("<tr><td CLASS='optBoxRequiredItem'>Service:</td><td><b>");
@@ -1060,7 +1060,7 @@ void request_command_data(int cmd) {
 			break;
 
 		case CMD_DELAY_HOST_NOTIFICATION:
-			printf("<tr><td CLASS='optBoxRequiredItem'>Host Name:</td><td><b>");
+			printf("<tr><td CLASS='optBoxRequiredItem'>Hostname:</td><td><b>");
 			printf("<INPUT TYPE='TEXT' NAME='host' VALUE='%s'>", escape_string(host_name));
 			printf("</b></td></tr>\n");
 			printf("<tr><td CLASS='optBoxRequiredItem'>Notification Delay (minutes from now):</td><td><b>");
@@ -1070,7 +1070,7 @@ void request_command_data(int cmd) {
 			break;
 
 		case CMD_DELAY_SVC_NOTIFICATION:
-			printf("<tr><td CLASS='optBoxRequiredItem'>Host Name:</td><td><b>");
+			printf("<tr><td CLASS='optBoxRequiredItem'>Hostname:</td><td><b>");
 			printf("<INPUT TYPE='TEXT' NAME='host' VALUE='%s'>", escape_string(host_name));
 			printf("</b></td></tr>\n");
 			printf("<tr><td CLASS='optBoxRequiredItem'>Service:</td><td><b>");
@@ -1084,7 +1084,7 @@ void request_command_data(int cmd) {
 		case CMD_SCHEDULE_SVC_CHECK:
 		case CMD_SCHEDULE_HOST_CHECK:
 		case CMD_SCHEDULE_HOST_SVC_CHECKS:
-			printf("<tr><td CLASS='optBoxRequiredItem'>Host Name:</td><td><b>");
+			printf("<tr><td CLASS='optBoxRequiredItem'>Hostname:</td><td><b>");
 			printf("<INPUT TYPE='TEXT' NAME='host' VALUE='%s'>", escape_string(host_name));
 			printf("</b></td></tr>\n");
 			if(cmd == CMD_SCHEDULE_SVC_CHECK) {
@@ -1118,7 +1118,7 @@ void request_command_data(int cmd) {
 		case CMD_START_OBSESSING_OVER_SVC:
 		case CMD_STOP_OBSESSING_OVER_SVC:
 		case CMD_CLEAR_SVC_FLAPPING_STATE:
-			printf("<tr><td CLASS='optBoxRequiredItem'>Host Name:</td><td><b>");
+			printf("<tr><td CLASS='optBoxRequiredItem'>Hostname:</td><td><b>");
 			printf("<INPUT TYPE='TEXT' NAME='host' VALUE='%s'>", escape_string(host_name));
 			printf("</b></td></tr>\n");
 			printf("<tr><td CLASS='optBoxRequiredItem'>Service:</td><td><b>");
@@ -1148,7 +1148,7 @@ void request_command_data(int cmd) {
 		case CMD_START_OBSESSING_OVER_HOST:
 		case CMD_STOP_OBSESSING_OVER_HOST:
 		case CMD_CLEAR_HOST_FLAPPING_STATE:
-			printf("<tr><td CLASS='optBoxRequiredItem'>Host Name:</td><td><b>");
+			printf("<tr><td CLASS='optBoxRequiredItem'>Hostname:</td><td><b>");
 			printf("<INPUT TYPE='TEXT' NAME='host' VALUE='%s'>", escape_string(host_name));
 			printf("</b></td></tr>\n");
 			print_comment_field(cmd);
@@ -1192,7 +1192,7 @@ void request_command_data(int cmd) {
 
 		case CMD_PROCESS_HOST_CHECK_RESULT:
 		case CMD_PROCESS_SERVICE_CHECK_RESULT:
-			printf("<tr><td CLASS='optBoxRequiredItem'>Host Name:</td><td><b>");
+			printf("<tr><td CLASS='optBoxRequiredItem'>Hostname:</td><td><b>");
 			printf("<INPUT TYPE='TEXT' NAME='host' VALUE='%s'>", escape_string(host_name));
 			printf("</b></td></tr>\n");
 			if(cmd == CMD_PROCESS_SERVICE_CHECK_RESULT) {
@@ -1227,7 +1227,7 @@ void request_command_data(int cmd) {
 		case CMD_SCHEDULE_HOST_SVC_DOWNTIME:
 		case CMD_SCHEDULE_SVC_DOWNTIME:
 
-			printf("<tr><td CLASS='optBoxRequiredItem'>Host Name:</td><td><b>");
+			printf("<tr><td CLASS='optBoxRequiredItem'>Hostname:</td><td><b>");
 			printf("<INPUT TYPE='TEXT' NAME='host' VALUE='%s'>", escape_string(host_name));
 			printf("</b></td></tr>\n");
 			if(cmd == CMD_SCHEDULE_SVC_DOWNTIME) {
@@ -1397,7 +1397,7 @@ void request_command_data(int cmd) {
 
 		case CMD_SEND_CUSTOM_HOST_NOTIFICATION:
 		case CMD_SEND_CUSTOM_SVC_NOTIFICATION:
-			printf("<tr><td CLASS='optBoxRequiredItem'>Host Name:</td><td><b>");
+			printf("<tr><td CLASS='optBoxRequiredItem'>Hostname:</td><td><b>");
 			printf("<INPUT TYPE='TEXT' NAME='host' VALUE='%s'>", escape_string(host_name));
 			printf("</b></td></tr>\n");
 
